@@ -1,0 +1,19 @@
+.gov-page {
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.gov-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.gov-head h2 {
+  padding: 10px;
+  font-size: 20px;
+  font-family: var(--font-cairo);
+}

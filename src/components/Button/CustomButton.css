@@ -1,0 +1,12 @@
+.custom-button {
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  font-family: 'Cairo', sans-serif;
+}
+
+.custom-button:hover {
+  opacity: 0.9;
+}

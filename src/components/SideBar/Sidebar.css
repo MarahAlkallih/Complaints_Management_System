@@ -1,0 +1,66 @@
+.sidebar {
+  width: 230px;
+  background: #0f172a;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  transition: 0.3s;
+   direction: rtl;
+   overflow-y: auto;
+     z-index: 1300;
+  overflow-y: auto;
+ 
+   
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sidebar-element {
+  padding: 12px;
+  border-bottom: 1px solid #1e293b;
+  transition: 0.3s;
+}
+
+.sidebar-link {
+  text-decoration: none;
+  color: #fff;    
+  font-size: 18px;
+   font-family: var(--font-cairo);
+ 
+}
+.sidebar-element:hover {
+  background: #1e293b;
+}
+
+.sidebar-link:hover {
+  color: #34d399;
+}
+
+
+/* الموبايل — مخفية */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    right: -230px;   /* بدل left */
+    top: 0;
+    height: 100%;
+    z-index: 1000;
+  }
+
+  .sidebar.open {
+    right: 0;   /* بدل left */
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px;     /* لأن السايدبار على اليمين الآن */
+    background: transparent;
+    border: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+  }
+}

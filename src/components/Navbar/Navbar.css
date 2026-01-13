@@ -1,0 +1,31 @@
+.navbar {
+  height: 60px;
+  background: #1e293b;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  justify-content: space-between;
+    direction: rtl;
+}
+
+.menu-btn {
+  font-size: 26px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-family: var(--font-cairo);
+
+}
+
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+}

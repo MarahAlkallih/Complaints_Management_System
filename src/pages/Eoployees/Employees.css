@@ -1,0 +1,53 @@
+.employees-page {
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.emp-head-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.emp-head-container h2 {
+  padding: 10px;
+  font-size: 18px;
+  font-family: var(--font-cairo);
+}
+
+.emp-add-btn {
+  font-family: var(--font-cairo);
+  font-size: 14px;
+  height: 36px;
+  padding: 0 18px;
+  margin: 5px;
+  background-color: var(--main-color);
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.emp-add-btn:hover {
+  background-color: #23623d;
+}
+
+.emp-grid-wrapper {
+  width: 100%;
+  height: calc(100vh - 220px);
+  min-height: 360px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+  direction: rtl;
+}
+
+.emp-datagrid {
+  border: none;
+}

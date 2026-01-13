@@ -1,0 +1,69 @@
+/* الحاوية الأساسية */
+.login-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  direction: rtl;
+  background: #fff;
+}
+
+
+.login-form-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* ← توسيط أفقي */
+  justify-content: center; /* ← توسيط عامودي */
+  padding: 40px;
+  gap: 20px;
+}
+
+
+
+.title {
+  font-size: 24px;
+  margin-bottom: 25px;
+  font-family: var(--font-cairo);
+}
+
+.login-form-section .input {
+ 
+  max-width: 420px;
+}
+
+
+.login-illustration-section {
+  flex: 1;
+  background: #72a98f;
+  border-radius:  0 50% 50%  0;
+  display: flex;
+  margin-right: 200px;
+  align-items: center;
+  justify-content: center;
+  width: 360px;         /* قابل للتعديل */
+  height: 100vh;        /* العرض = 2 × الارتفاع */
+  border-radius: 0 180px 180px 0;
+  /* overflow: hidden; */
+}
+
+.login-svg {
+  width: 80%;
+}
+
+
+
+@media (max-width: 900px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .login-illustration-section {
+    border-radius: 0;
+    height: 40vh;
+  }
+
+  .login-svg {
+    width: 60%;
+  }
+}

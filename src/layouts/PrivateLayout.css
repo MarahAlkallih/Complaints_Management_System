@@ -1,0 +1,16 @@
+.layout-container {
+  display: flex;
+  flex-direction: row-reverse; 
+}
+
+.layout-content {
+  flex: 1;
+  padding: 20px;
+  min-width: 0; /* allow content (DataGrid) to shrink inside flex */
+}
+
+@media (max-width: 768px) {
+  .layout-container {
+    padding-top: 0;
+  }
+}
